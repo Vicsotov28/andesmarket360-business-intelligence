@@ -1,0 +1,26 @@
+# Data files and backups
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.bak
+*.bacpac
+
+# Environment and local configuration
+.env
+*.user
+*.publish.xml
+*.config.local
+
+# Visual Studio generated files
+.vs/
+bin/
+obj/
+*.ispac
+*.asdatabase
+
+# Temporary and operating system files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
